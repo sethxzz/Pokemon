@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<link rel="icon" type="image/png" href="Imagens/pokebola.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pokémon Universe</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+
+<body>
+
+    <!-- CINEMATIC INTRO -->
+
+<div class="intro-screen" id="introScreen">
+
+    <div class="intro-particles"></div>
+
+    <div class="intro-content">
+
+        <img
+        src="Imagens/pokemonlogo.png"
+        class="intro-logo"
+        alt="Pokemon Logo">
+
+        <div class="intro-glow"></div>
+
+        <h1 class="intro-title">
+            POKÉMON UNIVERSE
+        </h1>
+
+        <p class="intro-subtitle">
+            PREPARE-SE PARA A JORNADA
+        </p>
+
+    </div>
+
+    <div class="intro-flash"></div>
+
+</div>
+
+<div class="dynamic-bg"></div>
+
+<audio
+id="introAudio"
+preload="auto">
+
+<source
+src="intro.mp3"
+type="audio/mpeg">
+
+</audio>
+
+    <div class="particles"></div>
+
+<header>
+
+<div class="head-left">
+
+    <img
+    src="Imagens/pokemonlogo.png"
+    class="pokemon-logo"
+    alt="Pokemon Logo"
+    >
+
+    <button class="explore-btn">
+        EXPLORE
+    </button>
+
+</div>
+
+    <div class="head-right">
+
+        <a href="#">INÍCIO</a>
+        <a href="#about">RESUMO</a>
+        <a href="#pokedex">POKÉDEX</a>
+        <a href="#footer">CONTATO</a>
+
+    </div>
+
+</header>
+
+<!-- HERO MODERNA -->
+
+<section class="hero-section">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <p class="hero-mini">
+            UNIVERSO POKÉMON • REGIÕES • BATALHAS • LENDAS
+        </p>
+
+        <h1>
+            EXPLORE O<br>
+            MUNDO DOS<br>
+            POKÉMONS
+        </h1>
+
+        <span>
+            Descubra curiosidades, regiões lendárias,
+            Pokémons icônicos e novidades da franquia
+            de maneira dinâmica.
+        </span>
+
+        <div class="hero-buttons">
+
+            <a href="#pokedex">
+                <button class="yellow-btn">
+                    VER POKÉDEX
+                </button>
+            </a>
+
+            <button class="dark-btn">
+                VER NOTÍCIAS
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- NEWS CARDS -->
+
+    <div class="news-wrapper">
+
+        <div class="news-card large-card autoDisplay">
+
+            <img src="Imagens/champions.png">
+
+            <div class="news-info">
+
+                <span class="tag">
+                    EVENTO
+                </span>
+
+                <h2>
+                    Novos eventos lendários
+                    chegam ao universo Pokémon
+                </h2>
+
+                <p>
+                    Descubra raids especiais,
+                    batalhas competitivas e
+                    recompensas exclusivas.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="side-news">
+
+            <div class="news-card small-card autoDisplay">
+
+                <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png">
+
+                <div class="news-info">
+
+                    <span class="tag">
+                        LENDA
+                    </span>
+
+                    <h3>
+                        Rayquaza domina os céus novamente
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <div class="news-card small-card autoDisplay">
+
+                <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png">
+
+                <div class="news-info">
+
+                    <span class="tag">
+                        FILME
+                    </span>
+
+                    <h3>
+                        Mewtwo retorna em novas histórias
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- STATS -->
+
+    <div class="hero-stats">
+
+        <div class="stat-box autoDisplay">
+
+            <h2>1000+</h2>
+
+            <p>
+                Pokémons disponíveis
+                na Pokédex
+            </p>
+
+        </div>
+
+        <div class="stat-box autoDisplay">
+
+            <h2>18</h2>
+
+            <p>
+                Tipos elementais
+                únicos
+            </p>
+
+        </div>
+
+        <div class="stat-box autoDisplay">
+
+            <h2>9</h2>
+
+            <p>
+                Regiões lendárias
+                exploráveis
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about-section" id="about">
+
+    <p>BEM VINDO AO UNIVERSO POKÉMON</p>
+
+    <h1>
+        TREINADORES.
+        BATALHAS.
+        LENDAS.
+    </h1>
+
+<div class="image-box autoTakeFull">
+
+    <img src="Imagens/battle.jpg" alt="">
+
+    <div class="pokemon-reveal">
+        <img src="Imagens/pokemonlogo.png" alt="">
+    </div>
+
+</div>
+
+    <h4>
+        “O mundo Pokémon é cheio de mistérios.”
+    </h4>
+
+    <h5>
+        Capture criaturas incríveis, descubra habilidades
+        únicas e monte sua equipe definitiva.
+    </h5>
+
+</section>
+
+<!-- INFO -->
+
+<section class="info-section">
+
+    <h3>EXPLORE A POKÉDEX</h3>
+
+    <p>
+        Descubra Pokémons na nossa vasta Pokédex e descubra seus atributos e evoluções.
+    </p>
+
+    <!-- FILTERS -->
+
+    <div class="filters">
+
+        <input
+        type="text"
+        id="search"
+        placeholder="Pesquisar Pokémon...">
+
+        <select id="typeFilter">
+            <option value="">Todos os Tipos</option>
+        </select>
+
+        <button id="shinyToggle" class="shiny-btn">
+    Modo Shiny: OFF
+</button>
+
+        <div class="info-layout">
+
+    <!-- POKEDEX INFO -->
+
+    <div class="info-left">
+
+    </div>
+
+</div>
+
+    </div>
+
+</section>
+
+<!-- LOADING -->
+
+<div id="loading" class="loading">
+    Carregando Pokémons...
+</div>
+
+
+
+<!-- POKEDEX -->
+
+<section class="pokedex-section" id="pokedex">
+
+    <div class="pokedex-grid" id="pokedexContainer">
+
+    </div>
+
+</section>
+
+<!-- PAGINATION -->
+
+<div class="pagination">
+
+    <button id="prevBtn">
+        ⬅
+    </button>
+
+    <span id="pageInfo"></span>
+
+    <button id="nextBtn">
+        ➡
+    </button>
+
+</div>
+
+<!-- MODAL -->
+
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <span class="close" id="closeModal">
+            &times;
+        </span>
+
+        <div id="modalBody"></div>
+
+    </div>
+
+</div>
+
+<section class="legend-page rayquaza">
+
+    <div class="legend-content">
+
+        <div class="legend-tag">
+            LENDÁRIO
+        </div>
+
+        <h1>RAYQUAZA</h1>
+
+        <p>
+            Rayquaza é a entidade suprema dos céus, um Pokémon lendário ancestral que vive acima da camada de ozônio observando o planeta em silêncio absoluto. Conhecido por interromper guerras entre titãs como Groudon e Kyogre, sua presença carrega uma aura divina e apocalíptica. Seus olhos brilhantes atravessam tempestades enquanto seu corpo colossal serpenteia pelos céus como um dragão celestial.
+        </p>
+
+        <button class="legend-btn">
+            HISTÓRIA
+        </button>
+
+    </div>
+
+    <!-- RAYQUAZA -->
+<img
+class="legend-pokemon"
+src="Imagens/rayquaza.png"
+alt="Rayquaza"
+/>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer id="footer">
+
+    <div class="footer-content">
+
+        <!-- Logo Pokémon -->
+        <img src="Imagens/pokemonlogo.png" alt="Pokémon Logo" class="footer-logo">
+
+        <p>
+            Desenvolvimento para estudos, utilizando
+            PokéAPI, HTML, CSS e JavaScript.
+        </p>
+
+        <!-- Redes Sociais -->
+        <div class="social-icons">
+
+            <a href="https://www.instagram.com/sethxz__">
+                <i class='bx bxl-instagram'></i>
+            </a>
+
+            <a href="https://github.com/sethxzz">
+                <i class='bx bxl-github'></i>
+            </a>
+
+            <a href="https://share.google/pPpyiCfQp8apdxmlP">
+                <i class='bx bxl-linkedin'></i>
+            </a>
+
+        </div>
+
+        <!-- Créditos -->
+        <h3 class="creator">
+            Criado por Lucca Portella
+        </h3>
+
+        <!-- Copyright -->
+        <span class="copyright">
+            © 2026 Pokémon
+        </span>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+
+
+
+</body>
+</html>
